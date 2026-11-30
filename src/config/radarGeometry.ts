@@ -126,9 +126,17 @@ function polarToXY(radius: number, deg: number): { x: number; y: number } {
  * "Justifying AI spend" is a field-level shift that has only just got there, so
  * it sits just inside the ring's outer edge (90): its centre stays in the ring
  * while its edge touches the border with "gaining traction".
+ * "Review shifts to verification" and "Supervision without recovery" are the
+ * mirror case: gaining traction and on the border with the centre, so they sit
+ * just inside the middle ring's inner edge (90). Supervision's edge touches the
+ * border (100). Review sits a little further out (125) because its sector is the
+ * top one, where the "Field-level shift" label sits on that border and its
+ * wedge is too narrow for the nudge to swing a blip past the label at 100.
  */
 const RADIUS_OVERRIDE: Readonly<Record<string, number>> = {
   "compute-becomes-a-budget-line": 84,
+  "review-shifts-to-verification": 125,
+  "supervision-without-recovery": 100,
 };
 
 /**

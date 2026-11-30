@@ -150,14 +150,14 @@ try {
   // 2. Ring placement by distance from centre.
   const bandOf = (d) => (d <= 90 ? "field-level-shift" : d <= 165 ? "gaining-traction" : d <= 250 ? "early-manifestations" : "outside");
   const spend = blips.find((b) => b.label.startsWith("Justifying AI spend"));
-  const evals = blips.find((b) => b.label.startsWith("Evals become the spec"));
+  const evals = blips.find((b) => b.label.startsWith("Evals gate AI releases"));
   check(
     "Justifying AI spend is in the innermost ring",
     spend && bandOf(spend.dist) === "field-level-shift",
     spend ? `dist=${spend.dist.toFixed(1)} band=${bandOf(spend.dist)}` : "not found",
   );
   check(
-    "Evals become the spec is at the rim",
+    "Evals gate AI releases is at the rim",
     evals && bandOf(evals.dist) === "early-manifestations",
     evals ? `dist=${evals.dist.toFixed(1)} band=${bandOf(evals.dist)}` : "not found",
   );
