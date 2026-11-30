@@ -183,11 +183,17 @@
       "stance": "supports",
       "primary": true,
       "note": "AWS Emulator: no person reviews changes; a change merges only after compilation, agent reviewers for standards and security, and a fidelity regression check, and the team spends most of its optimisation effort on that gate"
+    },
+    {
+      "signalId": "2026-02-18-02",
+      "stance": "supports",
+      "primary": false,
+      "note": "Simon Willison says his trust in agent output rests on conformance suites, tests and reproducible instructions rather than on reading the code. Secondary: a link roundup reporting Cursor's planner/worker/judge experiments. Moved from evals-become-the-spec by reviewer 2026-11-30 when that phenomenon was narrowed to evals for AI features."
     }
   ],
   "observedReach": "gaining-traction",
-  "reachRationale": "Review is being redistributed: automated review agents, linters and layered guardrails take over routine checking at Cloudflare, Anthropic and a small team that reviews by blast radius, so human attention goes to the highest-risk changes; leading practitioners have changed their stated advice. Further accounts show the same pattern in individual practice and small teams, at Spare, Tano and in Shopify's native rebuild, with human attention moving to the plan before work starts. Review agents without humans still merge far less than human-reviewed work, and assurance practice elsewhere remains diff-centric.",
-  "reachReviewedAt": "2026-11-09",
+  "reachRationale": "Review is being redistributed, and the shift sits on the border with the centre. Automated review agents, linters and layered guardrails take over routine checking at Cloudflare, Anthropic, AWS and Shopify, small teams merge without human review, and leading practitioners have publicly changed their advice, so line-by-line reading is no longer what the field expects as the default. It stops short of the centre because large ordinary employers such as Uber still have a person review every change, the Stack Overflow 2026 survey finds human-in-the-loop dominant, and review agents without humans still merge far less than human-reviewed work.",
+  "reachReviewedAt": "2026-11-30",
   "evidenceProfile": {
     "independentContexts": 14,
     "evidenceTypes": 4,
@@ -228,11 +234,5 @@
   "indicators": [],
   "construct": "Whether the assurance of AI-generated changes is moving from humans reading diffs to automated and layered checks — review agents, linters, tests, guardrails, risk-tiered review — with human attention reserved for the highest-risk changes. Not the volume of code generated, review queue length or acceptance rates on their own, or security-vulnerability rates, which show pressure on review but not any change in how assurance is done.",
   "lastReviewed": "2026-10-27",
-  "possibleReachChange": {
-    "reason": "gained 1 independent context(s) since reach was last reviewed (13 -> 14)",
-    "raisedAt": "2026-11-25",
-    "signalIds": [
-      "2026-11-16-02"
-    ]
-  }
+  "possibleReachChange": null
 }

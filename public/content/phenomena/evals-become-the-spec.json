@@ -1,41 +1,41 @@
 {
   "id": "evals-become-the-spec",
-  "label": "Evals become the spec",
-  "title": "Teams specify behaviour with tests a machine can run",
-  "thesis": "As machines write more of the implementation, the definition of \"done\" is moving from the code and the product document to an evaluation suite a machine can run. The evals, not the source code, become what people deliberately author.",
-  "currentPressure": "Generated implementations vary between runs and between models, so reading the code no longer tells a team whether the intended behaviour holds.",
+  "label": "Evals gate AI releases",
+  "title": "Teams building AI features define ‘done’ with evaluation suites",
+  "thesis": "When software relies on a language model, its code no longer pins down what it does: the model changes with vendor updates and answers differently from run to run. Teams building these features now define “done” with an evaluation suite, a set of scored test cases run on every change. Writing evals is becoming everyday product and engineering work, with its own job title.",
+  "currentPressure": "Vendors update their models every few weeks, so a feature that worked last month can quietly get worse without anyone touching the team’s code.",
   "status": "published",
   "primaryDimension": "skills-knowledge-and-learning",
-  "potentialImpact": "transformative",
+  "potentialImpact": "high",
   "implications": [
     {
       "dimension": "skills-knowledge-and-learning",
-      "statement": "Writing precise, falsifiable acceptance criteria becomes a more valuable skill than writing the implementation it constrains.",
+      "statement": "Writing evals becomes a core skill for product managers as well as engineers, because the eval suite is where a feature’s intended behaviour is written down.",
       "actors": [
         "developer",
-        "new-entrant"
+        "technical-lead"
+      ],
+      "pathIds": []
+    },
+    {
+      "dimension": "careers-occupations-and-labour-markets",
+      "statement": "An evals engineer role appears as an early technical hire at applied-AI companies and in enterprise teams that vet third-party models.",
+      "actors": [
+        "new-entrant",
+        "organisation"
       ],
       "pathIds": []
     },
     {
       "dimension": "nature-and-division-of-work",
-      "statement": "The durable artifact a team maintains shifts from source code towards the evaluation suite that bounds it.",
+      "statement": "The eval suite becomes the gate on every change, and maintaining it is continuous work, because the feature can break when the vendor’s model changes even if the team’s own code does not.",
       "actors": [
         "developer",
-        "technical-lead"
+        "reviewer"
       ],
       "pathIds": [
-        "evals-as-primary-artifact"
+        "evals-gate-every-release"
       ]
-    },
-    {
-      "dimension": "organisation-and-leadership",
-      "statement": "Sign-off moves from reviewing a change to accepting the evidence that a change satisfies its stated criteria.",
-      "actors": [
-        "technical-lead",
-        "engineering-manager"
-      ],
-      "pathIds": []
     }
   ],
   "evidence": [
@@ -44,12 +44,6 @@
       "stance": "supports",
       "primary": true,
       "note": "eval suites treated as the primary artifact; an 'evals engineer' role appearing in postings"
-    },
-    {
-      "signalId": "2026-04-13-03",
-      "stance": "supports",
-      "primary": true,
-      "note": "structured pre-change impact analysis cuts agent regressions 70% — designed verification works where naive instruction does not"
     },
     {
       "signalId": "2026-03-16-07",
@@ -62,50 +56,33 @@
       "stance": "contextual",
       "primary": true,
       "note": "newer models pass more checkpoints while emitting more unrequested change — pressure for tighter criteria"
-    },
-    {
-      "signalId": "2026-03-11-08",
-      "stance": "counter",
-      "primary": true,
-      "note": "Across six models on SWE-bench Verified, agents' own tests mostly act as observational feedback (print statements over assertions), and prompt-induced changes in test volume did not significantly change outcomes; the authors conclude agent-written testing reshapes process and cost more than final results."
-    },
-    {
-      "signalId": "2026-02-18-02",
-      "stance": "supports",
-      "primary": false,
-      "note": "The author states his credence in agent output turns on the presence of conformance suites, tests and reproducible instructions rather than on reading the code. Secondary: a roundup reporting Cursor's planner/worker/judge experiments rather than its own observation."
-    },
-    {
-      "signalId": "2026-11-16-02",
-      "stance": "supports",
-      "primary": true,
-      "note": "AWS Emulator: done means passing fidelity tests run against the real AWS cloud, and the lead names the test suite and merge gate as what lets the team trust code it does not read. The tests themselves are agent-written against a reference service; the people author and tune the gate"
     }
   ],
   "observedReach": "early-manifestations",
-  "reachRationale": "Named practitioner teams are treating eval suites as their primary specification and a dedicated role is appearing in job postings, but the practice is confined to teams building AI features and has not reached mainstream delivery.",
-  "reachReviewedAt": "2026-08-05",
+  "reachRationale": "Teams building AI features at applied-AI companies and a few large enterprises gate releases on evaluation suites and hire for an evals role, but the only evidence is one tooling vendor’s own account, and no independent measure shows how far the practice or the role has spread beyond its customers. Until a team’s own account or job data confirms it, it stays at the rim.",
+  "reachReviewedAt": "2026-11-30",
   "contested": false,
   "contestedNote": null,
   "whatWouldChangeThis": [
-    "Eval suites stay confined to AI-feature teams through 2027 while mainstream delivery remains document- and code-centric",
-    "Machine-generated evaluations prove no more trustworthy than machine-generated tests, removing the labour saving that makes the practice attractive"
+    "Evals stay a job for ML specialists instead of becoming the release check that product teams own.",
+    "The evals engineer title fades and the work goes back to QA or ML engineers.",
+    "Vendors’ ready-made evaluation tools replace the suites teams write themselves."
   ],
   "developmentPaths": [
     {
-      "id": "evals-as-primary-artifact",
-      "title": "Evals as the primary artifact",
-      "description": "The evaluation suite becomes the reviewed, versioned specification; code is treated as generated output."
+      "id": "evals-gate-every-release",
+      "title": "Evals gate every release",
+      "description": "Every change to an AI feature must pass its eval suite before it ships, and the suite is kept up as carefully as the code."
     },
     {
-      "id": "evals-as-a-gate-only",
-      "title": "Evals as a gate, not a spec",
-      "description": "Eval suites are adopted purely as a release gate while intent continues to live in prose and code."
+      "id": "evals-stay-with-specialists",
+      "title": "Evals stay with specialists",
+      "description": "Evaluation remains occasional work for ML or QA specialists rather than a release check product teams own."
     },
     {
-      "id": "specification-stays-prose",
-      "title": "Specification stays prose",
-      "description": "Executable criteria prove too costly to author and maintain, and specification remains a human-to-human document."
+      "id": "vendors-own-evaluation",
+      "title": "Vendors own evaluation",
+      "description": "Managed evaluation from model vendors and tooling companies replaces the suites teams write themselves."
     }
   ],
   "related": [
@@ -116,20 +93,14 @@
   ],
   "indicators": [],
   "evidenceProfile": {
-    "independentContexts": 3,
-    "evidenceTypes": 2,
-    "quartersSpanned": 2,
-    "counterEvidence": true
+    "independentContexts": 1,
+    "evidenceTypes": 1,
+    "quartersSpanned": 1,
+    "counterEvidence": false
   },
   "firstObserved": "2026-01-08",
-  "latestEvidenceDate": "2026-11-11",
-  "construct": "Whether the artifact that defines 'done' for software is shifting from code and product documents to an executable evaluation or acceptance suite that humans deliberately author — including the practices and roles that form around it. Not how much developers trust or verify AI code, model benchmark scores, or general testing practice, which move without the eval suite becoming the specification.",
+  "latestEvidenceDate": "2026-07-27",
+  "construct": "Whether teams building software that relies on model outputs make an evaluation suite (scored cases run against the feature on every change) the artifact that defines “done”, and the work, skills and roles that form around authoring and maintaining it: who writes evals, whether evals gate releases, and hiring for evals roles. Not model benchmark scores or leaderboards; not testing or verification of code written by agents, which belongs to review-shifts-to-verification; not developers’ trust in AI-generated code; and not adoption of AI features on its own. All of these move without evals becoming the specification.",
   "lastReviewed": "2026-10-27",
-  "possibleReachChange": {
-    "reason": "gained 1 independent context(s) since reach was last reviewed (2 -> 3)",
-    "raisedAt": "2026-11-25",
-    "signalIds": [
-      "2026-11-16-02"
-    ]
-  }
+  "possibleReachChange": null
 }

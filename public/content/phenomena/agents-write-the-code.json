@@ -107,13 +107,7 @@
   },
   "firstObserved": "2026-01-22",
   "latestEvidenceDate": "2026-11-11",
-  "reachReviewedAt": "2026-11-10",
+  "reachReviewedAt": "2026-11-25",
   "lastReviewed": "2026-10-27",
-  "possibleReachChange": {
-    "reason": "gained 1 independent context(s) since reach was last reviewed (6 -> 7)",
-    "raisedAt": "2026-11-25",
-    "signalIds": [
-      "2026-11-16-02"
-    ]
-  }
+  "possibleReachChange": null
 }
