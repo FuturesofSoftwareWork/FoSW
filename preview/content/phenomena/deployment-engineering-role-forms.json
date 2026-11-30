@@ -5,7 +5,7 @@
   "thesis": "Taking AI from pilot into production inside a business is becoming a separate engineering job, and the model vendors are the ones defining it. Openings for forward-deployed engineers, who work inside the customer's organisation, rose more than fourfold in a year across thousands of tech companies, though partly through renaming. Anthropic is paying to train and certify 10,000 of them in consultancies and banks, and OpenAI grew its own group from two people to about 140.",
   "construct": "The number of engineers whose job is to put AI systems into production inside a customer's or employer's business (forward-deployed or deployment engineers), measured as staff in such groups, job openings for the role and people trained or credentialed for it, and whether the work forms a distinct role with its own hiring, career path and credential. Not general AI or machine-learning engineering hiring, the share of job postings that mention LLMs, AI tool adoption by developers, consultancy AI revenue or vendor partnership announcements, all of which can grow without any distinct deployment role forming.",
   "currentPressure": "Anthropic's stated rationale for its programme is that people who can make AI work inside a real business have become the hardest talent to find, and OpenAI's deployment engineers spend about half their time on customer sites.",
-  "status": "draft",
+  "status": "published",
   "primaryDimension": "careers-occupations-and-labour-markets",
   "potentialImpact": "moderate",
   "implications": [
@@ -70,5 +70,6 @@
   },
   "firstObserved": "2026-08-15",
   "latestEvidenceDate": "2026-11-10",
-  "reachReviewedAt": "2026-11-25"
+  "reachReviewedAt": "2026-11-25",
+  "lastReviewed": "2026-11-30"
 }
