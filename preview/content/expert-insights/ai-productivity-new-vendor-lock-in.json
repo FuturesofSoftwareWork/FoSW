@@ -1,9 +1,9 @@
 {
   "id": "ai-productivity-new-vendor-lock-in",
-  "title": "AI boosts productivity, but creates new kinds of vendor lock-in",
+  "title": "AI productivity gains come with new dependencies",
   "author": "Arto Wallin, Petri Kettunen, Arash Hajikhani, Nea Pirttinen",
   "authorRole": "VTT & University of Helsinki",
-  "excerpt": "When AI becomes the new normal in a software company, delivery times shrink and sales can take on more work. At the same time, dependencies emerge that are considerably harder to break free from than switching a traditional cloud provider.",
+  "excerpt": "A company can get more done with AI while becoming less able to change how it works. Keeping that freedom takes time and money, and may mean delivering less today.",
   "markdownFile": "ai-productivity-new-vendor-lock-in.md",
   "date": "2026-12-03",
   "status": "published",
@@ -14,10 +14,11 @@
   ],
   "tags": [
     "software-work",
-    "vendor-lock-in",
     "technological-dependency",
+    "vendor-lock-in",
     "AI-economics",
     "skills",
+    "learning",
     "business-continuity",
     "workshop"
   ]
