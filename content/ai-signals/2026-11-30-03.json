@@ -1,0 +1,40 @@
+{
+  "id": "2026-11-30-03",
+  "title": "An engineering manager's team went from two reviewers per change to none in a few months, and designers and a PM began shipping code",
+  "summary": "Anton Zaides, an engineering manager at HoneyBook, describes how his team of seven engineers, a PM, a designer and an analyst rebuilt its way of working three times in twelve months while moving to agent-written code. In the repository where review was optional, the team went within a couple of months from two people reviewing and understanding each change to none, and the result was a buggy codebase full of duplication. He concludes that review had been holding peer pressure: once nobody would read a change, it became easier to cut corners on one's own understanding too.\n\nRoles blurred at the same time. The designer became the heaviest opener of pull requests, including a 10,000-line rewrite of the onboarding flow with mocked backend data, and the PM, a content designer and the analyst also contributed code; the team stopped reviewing the designer's changes. Some engineers were frustrated at becoming 'enter pressers', feeling this was not what they had signed up for. In August the team's most experienced engineer asked in the team channel to bring reviews back, as the best way the team had of sharing work and discussing solutions.\n\nZaides also cut his one-to-ones from weekly to fortnightly to spend more time in code, and reversed it after a month.",
+  "source": "Practitioner newsletter (manager.dev)",
+  "sourceUrl": "https://www.manager.dev/newsletter/an-engineering-manager-s-crazy-year",
+  "sourceType": "social",
+  "signalType": "practitioner-account",
+  "signalStrength": "weak",
+  "signalStage": "leading",
+  "observer": "Anton Zaides, engineering manager at HoneyBook, writing about his own team of seven engineers; the essay was a category winner in The Pragmatic Engineer's essay challenge.",
+  "leadTimeEstimate": "~6-12 months",
+  "corroboration": [
+    "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge"
+  ],
+  "detectedAt": "2026-11-30",
+  "date": "2026-10-29",
+  "status": "published",
+  "tags": [
+    "code review",
+    "role blurring",
+    "engineering management",
+    "shared understanding",
+    "designers shipping code"
+  ],
+  "category": [
+    "SDLC Change",
+    "Org & Leadership",
+    "Work Wellbeing"
+  ],
+  "whyItMatters": [
+    "**Optional review becomes no review** — when review is not mandatory, a team under agent-driven pace can drop it entirely within months.",
+    "**Review carried hidden functions** — it was also how the team shared knowledge and held each other to understanding the code.",
+    "**Non-engineers now open production changes** — designers, PMs and analysts contributing code leaves engineers deciding whether and how to review it."
+  ],
+  "recommendedActions": [],
+  "risksAndCaveats": [
+    "**Single firsthand report** — one manager's account of one team, not independently validated."
+  ]
+}

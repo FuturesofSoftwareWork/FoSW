@@ -1,0 +1,39 @@
+{
+  "id": "2026-11-30-04",
+  "title": "A 250-person software company offers departure packages to staff who do not want to go 'all-in' on AI, and stops replacing those who leave",
+  "summary": "Marc-André Moreau, CTO of Devolutions, a bootstrapped Canadian software company with over 250 employees, describes how the firm turned itself 'AI-native' from October 2025. The CEO told staff that those who stay need to commit to AI, and employees who did not want to be part of the new company were offered a voluntary departure package. Only a few took it in autumn 2025; in 2026 the company offered early retirement packages, which most eligible employees accepted. There were no mass layoffs. The company has not stopped hiring but has stopped replacing, so headcount stays flat while, in his words, every new hire supports the new company and every departure moves it further from the old one.\n\nThe work changed alongside. Every employee went through AI training, a team of AI champions and two AI committees, one with executive leadership, steer adoption, and the volume of tools to vet outran the legal and security teams. Review no longer covers every line: changes get a local AI review and a second AI review on the pull request, a person looks closely only when the blast radius is large, and a pilot lets AI approve pull requests that meet set criteria.\n\nMoreau says he now runs agents overnight and is not sure how healthy that is in the long term.",
+  "source": "Company Blog (CTO essay)",
+  "sourceUrl": "https://devolutions.net/blog/development-evolutions-at-devolutions/",
+  "sourceType": "social",
+  "signalType": "practitioner-account",
+  "signalStrength": "weak",
+  "signalStage": "leading",
+  "observer": "Marc-André Moreau, CTO of Devolutions (over 250 employees, headquartered in Lavaltrie, Quebec), describing decisions he took part in; written for The Pragmatic Engineer's essay challenge.",
+  "leadTimeEstimate": "~6-12 months",
+  "corroboration": [],
+  "detectedAt": "2026-11-30",
+  "date": "2026-10-26",
+  "status": "published",
+  "tags": [
+    "workforce change",
+    "voluntary departure",
+    "AI-native company",
+    "code review",
+    "AI governance"
+  ],
+  "category": [
+    "Org & Leadership",
+    "Business Impact",
+    "SDLC Change"
+  ],
+  "whyItMatters": [
+    "**Attrition replaces layoffs** — workforce change happens through departure offers and unreplaced leavers, which headcount figures do not show.",
+    "**Commitment becomes a condition** — staff are asked to opt in to an AI-first way of working or take a package to leave.",
+    "**Approval moves to rules** — human review is kept for high-risk changes, and an AI approves the rest against set criteria."
+  ],
+  "recommendedActions": [],
+  "risksAndCaveats": [
+    "**Management's own account** — the CTO describes decisions he helped make; no figures are given for how many people left or how employees saw the offers.",
+    "**Outside the usual window** — the essay is dated 26 October and reached wider attention through The Pragmatic Engineer on 24 November."
+  ]
+}

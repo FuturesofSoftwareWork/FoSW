@@ -1,0 +1,39 @@
+{
+  "id": "2026-11-30-02",
+  "title": "A founding engineer's own records: ten times the merged work, no human code review, and more tiredness at the end of each day",
+  "summary": "Neil Kakkar compared his own merged pull requests across three employers in an essay that won The Pragmatic Engineer's essay challenge. At PostHog, before AI, he merged about 8–20 a month; as founding engineer at Tano, a startup of about ten people, he merges over 200, roughly ten times as many. He works on three to five things at once, lets agents run for one to two hours per feature, and leaves his laptop running overnight.\n\nThe team's working arrangements changed with it. At Tano there are no human pull-request reviews: an automated reviewer runs on every change, a deeper agent is used for risky ones, and median time to merge is under an hour. There is no product manager; he does that work himself, and planning is a weekly roadmapping session. He says that not reading most code means missing context across the business, and raises the risk of knowledge resting with one person.\n\nHe is explicit about the cost to himself. He reports feeling more mentally tired at the end of each day than he used to, constant context switching, and a sense of not doing enough that he calls overwhelming, which he now manages by capping his core hours at 9 to 6. Incidents shipped at this speed include a migration that blocked ingestion, a currency-unit error in agent-written code caught only after deploy, and a migration error that paid creators twice.",
+  "source": "The Pragmatic Engineer (practitioner essay)",
+  "sourceUrl": "https://newsletter.pragmaticengineer.com/p/how-software-engineering-is-changing",
+  "sourceType": "social",
+  "signalType": "practitioner-account",
+  "signalStrength": "weak",
+  "signalStage": "leading",
+  "observer": "Neil Kakkar, founding engineer at Tano, previously four years at PostHog (latterly leading a product team) and three at Bloomberg; compares his own merged-PR records across the three employers.",
+  "leadTimeEstimate": "~12-18 months",
+  "corroboration": [],
+  "detectedAt": "2026-11-30",
+  "date": "2026-11-03",
+  "status": "published",
+  "tags": [
+    "code review",
+    "wellbeing",
+    "context switching",
+    "startups",
+    "shared understanding"
+  ],
+  "category": [
+    "Work Wellbeing",
+    "SDLC Change",
+    "Org & Leadership"
+  ],
+  "whyItMatters": [
+    "**Human review disappears entirely** — at a small company, review moved wholly to automated agents, with risk handled by a deeper agent rather than a person.",
+    "**Output rises, so does fatigue** — a tenfold increase in merged work came with more daily mental tiredness and self-imposed limits on hours.",
+    "**Shared understanding thins out** — when nobody reads most code, knowledge of the system concentrates in whoever directed the agents."
+  ],
+  "recommendedActions": [],
+  "risksAndCaveats": [
+    "**Single firsthand report** — one engineer at a ten-person startup, not independently validated; merged pull requests are an easily gamed measure, as he notes himself.",
+    "**Different companies, different cultures** — the comparison spans PostHog and an AI-native startup, so the change cannot be attributed to AI alone."
+  ]
+}

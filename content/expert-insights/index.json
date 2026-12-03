@@ -1,6 +1,12 @@
 {
-  "lastUpdated": "2026-11-10T00:00:00Z",
+  "lastUpdated": "2026-12-03T00:00:00Z",
   "items": [
+    {
+      "id": "ai-productivity-new-vendor-lock-in",
+      "file": "ai-productivity-new-vendor-lock-in.json",
+      "date": "2026-12-03",
+      "status": "published"
+    },
     {
       "id": "software-work-when-ai-stops-being-rationed",
       "file": "software-work-when-ai-stops-being-rationed.json",
