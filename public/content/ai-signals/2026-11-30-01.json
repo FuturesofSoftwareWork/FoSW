@@ -1,0 +1,45 @@
+{
+  "id": "2026-11-30-01",
+  "title": "Survey of 377 engineers and leaders: review capacity is now the biggest drag on delivery, and nearly half say agents review the code agents wrote",
+  "summary": "LeadDev's AI Code Review Report 2026 surveyed 377 engineers and engineering leaders in the US and Europe about how they review code they did not write. 45% name review capacity as the single biggest drag on delivery, and more say review cycles have slowed since adopting AI (38%) than say they have sped up (25%). Half report that pull requests per developer have risen by at least a quarter, and two thirds that pull requests have grown larger.\n\nThe human side of review is thinning in specific ways. Only 26% are very confident they understand AI-generated changes as well as human-written ones, 68% say reviewers do not consistently know which changes need deeper scrutiny, and only 18% say reviewers regularly have enough context to judge architectural impact. 47% say their organisations rely on coding agents to review code those agents wrote, although 82% still say developers manually review most or all AI-generated code before merge.\n\nAccountability is unsettled. Only 14% have clearly defined, consistently applied standards for reviewing AI code. Asked who answers for production behaviour when one agent writes a change, another reviews it and an automated system merges it, 48% name the person who requested the change and 14% the person who approved it.",
+  "source": "LeadDev (report sponsored by CodeRabbit)",
+  "sourceUrl": "https://leaddev.com/the-ai-code-review-report-2026/",
+  "sourceType": "article",
+  "signalType": "field-report",
+  "signalStrength": "emerging",
+  "signalStage": "concurrent",
+  "sampleSize": "377 engineers and engineering leaders in the US and Europe (325 completed the full survey)",
+  "sponsor": "CodeRabbit",
+  "leadTimeEstimate": "confirms current practice; the accountability split is ~6-12 months ahead of formal policy",
+  "corroboration": [
+    "https://venturebeat.com/technology/nearly-half-of-surveyed-engineers-and-leaders-say-the-ai-agents-that-write-their-code-also-review-it"
+  ],
+  "detectedAt": "2026-11-30",
+  "date": "2026-11-24",
+  "status": "published",
+  "tags": [
+    "code review",
+    "accountability",
+    "review capacity",
+    "AI agents",
+    "verification"
+  ],
+  "category": [
+    "Quality & Testing",
+    "SDLC Change",
+    "Org & Leadership"
+  ],
+  "whyItMatters": [
+    "**Review is the new constraint** — nearly half of respondents say review capacity, not writing code, is what limits delivery.",
+    "**Reviewers lack the context** — fewer than one in five say reviewers regularly have enough context to judge a change's wider impact.",
+    "**Nobody agreed who answers** — when agents write, review and merge, most point at the requester, which moves accountability away from the review step."
+  ],
+  "recommendedActions": [
+    "**Name the accountable person** — decide, in writing, who answers for production behaviour of a change that no human reviewed line by line.",
+    "**Tier review by risk** — set explicit criteria for which changes get deep human review instead of leaving it to each reviewer."
+  ],
+  "risksAndCaveats": [
+    "**Vendor-sponsored survey** — CodeRabbit sells AI code review, and a finding that review is the bottleneck favours its product.",
+    "**Most figures second-hand** — the full report is behind a registration wall; beyond four headline numbers, figures here come from VentureBeat's reading of it, and the fieldwork period and role mix are not stated."
+  ]
+}
