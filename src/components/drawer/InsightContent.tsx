@@ -5,6 +5,18 @@ import remarkGfm from "remark-gfm";
 import type { ExpertInsight } from "@/types/content";
 import type { Phenomenon } from "@/types/phenomenon";
 
+/**
+ * The first paragraph is the article's standfirst. It has to read as a
+ * different kind of text from the body, not as a slightly larger body
+ * paragraph: bigger, white, tighter leading and a short gold rule beneath.
+ * Written out twice because Tailwind needs static class names: once as
+ * child variants for the markdown body, once for paragraphs rendered directly.
+ */
+const LEAD_IN_PROSE =
+  "[&>p:first-of-type]:text-[1.35rem] md:[&>p:first-of-type]:text-[1.6rem] [&>p:first-of-type]:text-white [&>p:first-of-type]:leading-[1.45] [&>p:first-of-type]:mt-0 [&>p:first-of-type]:mb-12 [&>p:first-of-type]:pb-8 [&>p:first-of-type]:relative [&>p:first-of-type]:after:absolute [&>p:first-of-type]:after:left-0 [&>p:first-of-type]:after:bottom-0 [&>p:first-of-type]:after:h-[3px] [&>p:first-of-type]:after:w-16 [&>p:first-of-type]:after:bg-neon-gold [&>p:first-of-type]:after:content-['']";
+const LEAD_PARAGRAPH =
+  "first-of-type:text-[1.35rem] md:first-of-type:text-[1.6rem] first-of-type:text-white first-of-type:leading-[1.45] first-of-type:mb-12 first-of-type:pb-8 first-of-type:relative first-of-type:after:absolute first-of-type:after:left-0 first-of-type:after:bottom-0 first-of-type:after:h-[3px] first-of-type:after:w-16 first-of-type:after:bg-neon-gold first-of-type:after:content-['']";
+
 const countWords = (text: string): number =>
   text.trim().split(/\s+/).filter(Boolean).length;
 
@@ -99,7 +111,7 @@ const InsightContent = ({
       </h2>
 
       {/* Full article body */}
-      <div className="prose prose-invert prose-lg max-w-none font-serif text-gray-200 leading-[1.75] selection:bg-neon-gold/30 selection:text-white [counter-reset:section] [&>p:first-of-type]:text-xl [&>p:first-of-type]:text-gray-100 [&>p:first-of-type]:leading-[1.6] [&>p:first-of-type]:mb-10">
+      <div className={`prose prose-invert prose-lg max-w-none font-serif text-gray-200 leading-[1.75] selection:bg-neon-gold/30 selection:text-white [counter-reset:section] ${LEAD_IN_PROSE}`}>
         {markdownSource ? (
           <Markdown
             remarkPlugins={[remarkGfm]}
@@ -295,7 +307,7 @@ const InsightContent = ({
                 return (
                   <p
                     key={index}
-                    className="mb-8 first-of-type:text-xl first-of-type:text-gray-100 first-of-type:leading-[1.6] first-of-type:mb-10"
+                    className={`mb-8 ${LEAD_PARAGRAPH}`}
                   >
                     {block.text}
                   </p>
@@ -308,7 +320,7 @@ const InsightContent = ({
           data.paragraphs?.map((paragraph, index) => (
             <p
               key={index}
-              className="mb-8 first-of-type:text-xl first-of-type:text-gray-100 first-of-type:leading-[1.6] first-of-type:mb-10"
+              className={`mb-8 ${LEAD_PARAGRAPH}`}
             >
               {paragraph}
             </p>
