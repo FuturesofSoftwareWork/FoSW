@@ -5,7 +5,7 @@
   "thesis": "As agents write more of a codebase and fewer people read it, knowledge of how a system works is leaving the team that owns it. Some teams simply lose it: engineers answer for code they have not read, and what is known ends up with whoever directed the agents. Others move it on purpose into tests, checks and specifications, so that people without that knowledge can still change the system safely.",
   "construct": "How much of a codebase the team answerable for it understands, and how that understanding is kept and shared: whether the people who own the code have read it or can explain it; whether review, pairing or demos still pass knowledge between people; whether knowledge ends up with whoever directed the agents; and whether it is deliberately moved into tests, checks or specifications instead. Not who is answerable for a change (responsibility-without-means), how changes are checked before merge (review-shifts-to-verification), what individual learners acquire (the-vanishing-apprenticeship), whether people feel they wrote the code (supervision-without-recovery), or code quality, duplication, revert and defect rates, all of which can move while the team's understanding of its system stays the same.",
   "currentPressure": "Agents produce more code than anyone reads, and code review, which used to spread knowledge of a system across a team, is being replaced by automated checks or dropped altogether.",
-  "status": "draft",
+  "status": "published",
   "primaryDimension": "skills-knowledge-and-learning",
   "potentialImpact": "high",
   "implications": [
@@ -108,5 +108,6 @@
     "counterEvidence": false
   },
   "firstObserved": "2026-04-13",
-  "latestEvidenceDate": "2026-12-01"
+  "latestEvidenceDate": "2026-12-01",
+  "lastReviewed": "2026-12-09"
 }

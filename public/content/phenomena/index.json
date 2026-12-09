@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T13:15:51Z",
+  "lastUpdated": "2026-12-09T15:29:43Z",
   "items": [
     {
       "id": "review-shifts-to-verification",
@@ -113,7 +113,7 @@
       "id": "knowledge-leaves-the-team",
       "file": "knowledge-leaves-the-team.json",
       "date": "2026-12-09",
-      "status": "draft"
+      "status": "published"
     }
   ]
 }
