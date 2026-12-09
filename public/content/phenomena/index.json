@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T08:12:40Z",
+  "lastUpdated": "2026-12-09T13:15:51Z",
   "items": [
     {
       "id": "review-shifts-to-verification",
@@ -108,6 +108,12 @@
       "file": "deployment-engineering-role-forms.json",
       "date": "2026-11-25",
       "status": "published"
+    },
+    {
+      "id": "knowledge-leaves-the-team",
+      "file": "knowledge-leaves-the-team.json",
+      "date": "2026-12-09",
+      "status": "draft"
     }
   ]
 }

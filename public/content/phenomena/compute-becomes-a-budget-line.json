@@ -159,6 +159,12 @@
       "stance": "supports",
       "primary": true,
       "note": "Stack Overflow Developer Survey 2026 (30,903 responses, Jun-Aug 2026): 38% of respondents' organisations set AI usage limits, 28% review spending data, 27% route work to different models, 25% limit who may use AI; 21% say spending is rising. Unweighted, recruited via Stack Overflow"
+    },
+    {
+      "signalId": "2026-12-07-02",
+      "stance": "contextual",
+      "primary": true,
+      "note": "Ramp lists tying AI spend to business outcomes among the things that did not work, as AI spending rose and releases stayed flat"
     }
   ],
   "observedReach": "field-level-shift",
@@ -202,7 +208,7 @@
     "counterEvidence": true
   },
   "firstObserved": "2026-01-09",
-  "latestEvidenceDate": "2026-10-20",
+  "latestEvidenceDate": "2026-12-01",
   "construct": "Whether engineering organisations plan, attribute, cap and justify the cost of AI work as a managed operating expense, and how that spend relates to what it delivers per task. Not model price cuts, total AI adoption, or benchmark scores, all of which move without any organisation changing how it accounts for or approves AI spend.",
   "lastReviewed": "2026-10-27"
 }

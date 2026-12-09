@@ -189,13 +189,43 @@
       "stance": "supports",
       "primary": false,
       "note": "Simon Willison says his trust in agent output rests on conformance suites, tests and reproducible instructions rather than on reading the code. Secondary: a link roundup reporting Cursor's planner/worker/judge experiments. Moved from evals-become-the-spec by reviewer 2026-11-30 when that phenomenon was narrowed to evals for AI features."
+    },
+    {
+      "signalId": "2026-12-09-01",
+      "stance": "supports",
+      "primary": true,
+      "note": "Team's own practice: every agent correction encoded as a lint rule or boundary check; agents merge most PRs; human review reduced to inspecting verification evidence (videos, screenshots, state diagrams, proofs); 11,000 PRs/month, ~0.5% reverted"
+    },
+    {
+      "signalId": "2026-11-30-01",
+      "stance": "supports",
+      "primary": true,
+      "note": "Survey of 377 engineers and leaders (CodeRabbit-sponsored): 47% say agents review code agents wrote; but 82% still say developers manually review most or all AI code before merge, and only 14% have defined standards for reviewing AI code"
+    },
+    {
+      "signalId": "2026-11-30-04",
+      "stance": "supports",
+      "primary": true,
+      "note": "CTO's account of a 250-person company: local AI review plus AI review on the PR, a person looks closely only when blast radius is large, pilot of AI approving PRs that meet set criteria"
+    },
+    {
+      "signalId": "2026-11-30-02",
+      "stance": "supports",
+      "primary": true,
+      "note": "Founding engineer at a ~10-person startup: no human PR review; automated reviewer on every change, a deeper agent for risky ones; median time to merge under an hour"
+    },
+    {
+      "signalId": "2026-11-30-03",
+      "stance": "counter",
+      "primary": true,
+      "note": "One team (HoneyBook) went from two human reviewers per change to none with no layered checks in their place; codebase became buggy and duplicated, and the most experienced engineer asked to bring human review back"
     }
   ],
   "observedReach": "gaining-traction",
   "reachRationale": "Review is being redistributed, and the shift sits on the border with the centre. Automated review agents, linters and layered guardrails take over routine checking at Cloudflare, Anthropic, AWS and Shopify, small teams merge without human review, and leading practitioners have publicly changed their advice, so line-by-line reading is no longer what the field expects as the default. It stops short of the centre because large ordinary employers such as Uber still have a person review every change, the Stack Overflow 2026 survey finds human-in-the-loop dominant, and review agents without humans still merge far less than human-reviewed work.",
   "reachReviewedAt": "2026-11-30",
   "evidenceProfile": {
-    "independentContexts": 14,
+    "independentContexts": 18,
     "evidenceTypes": 4,
     "quartersSpanned": 5,
     "counterEvidence": true
@@ -203,7 +233,7 @@
   "contested": false,
   "contestedNote": null,
   "firstObserved": "2025-12-01",
-  "latestEvidenceDate": "2026-11-11",
+  "latestEvidenceDate": "2026-11-24",
   "whatWouldChangeThis": [
     "Review practice stays diff-centric through 2027 despite sustained volume growth",
     "Automated reviewers are rolled back after escaped-defect rates rise"
@@ -234,5 +264,15 @@
   "indicators": [],
   "construct": "Whether the assurance of AI-generated changes is moving from humans reading diffs to automated and layered checks — review agents, linters, tests, guardrails, risk-tiered review — with human attention reserved for the highest-risk changes. Not the volume of code generated, review queue length or acceptance rates on their own, or security-vulnerability rates, which show pressure on review but not any change in how assurance is done.",
   "lastReviewed": "2026-10-27",
-  "possibleReachChange": null
+  "possibleReachChange": {
+    "reason": "gained 4 independent context(s) since reach was last reviewed (14 -> 18)",
+    "raisedAt": "2026-12-09",
+    "signalIds": [
+      "2026-12-09-01",
+      "2026-11-30-01",
+      "2026-11-30-04",
+      "2026-11-30-02",
+      "2026-11-30-03"
+    ]
+  }
 }
