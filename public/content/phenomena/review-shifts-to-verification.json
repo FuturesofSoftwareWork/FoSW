@@ -161,12 +161,6 @@
       "note": "one engineer, six months with no hand-written code: agent-to-agent review plus browser validation of the running system replaced reading the diff; human attention moved to design before work starts (single account, vendor employee)"
     },
     {
-      "signalId": "2026-11-09-01",
-      "stance": "supports",
-      "primary": true,
-      "note": "ten-person startup merging ~30 PRs a day: an automated review agent runs on every PR and there is no human review; author says revert rate 6x lower than at PostHog (single account)"
-    },
-    {
       "signalId": "2026-09-14-01",
       "stance": "supports",
       "primary": true,
@@ -225,7 +219,7 @@
   "reachRationale": "Review is being redistributed, and the shift sits on the border with the centre. Automated review agents, linters and layered guardrails take over routine checking at Cloudflare, Anthropic, AWS and Shopify, small teams merge without human review, and leading practitioners have publicly changed their advice. In a 2026 survey of 377 engineers and leaders, 47% say agents already review code that agents wrote. It stops short of the centre because the same survey finds 82% still read most or all AI-generated code by hand, large ordinary employers such as Uber still have a person review every change, the Stack Overflow 2026 survey finds human-in-the-loop dominant, review agents without humans still merge far less than human-reviewed work, and at least one team that dropped human review without checks in its place saw its codebase degrade.",
   "reachReviewedAt": "2026-12-09",
   "evidenceProfile": {
-    "independentContexts": 18,
+    "independentContexts": 17,
     "evidenceTypes": 4,
     "quartersSpanned": 5,
     "counterEvidence": true

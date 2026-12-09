@@ -95,12 +95,6 @@
       "note": "KAIST/CMU observation of 19 experienced developers: waiting on agents is a distinct stage, filled with planning and instructing the next task rather than rest; work becomes overlapping supervision (preprint)"
     },
     {
-      "signalId": "2026-11-09-01",
-      "stance": "supports",
-      "primary": true,
-      "note": "engineer running three to five agent tasks at once reports more time switching between them, more mental tiredness at day's end, while his PR output rose 11x (single account)"
-    },
-    {
       "signalId": "2026-08-12-01",
       "stance": "supports",
       "primary": true,
@@ -134,7 +128,7 @@
     "Teams that deliberately schedule supervision load report no better experience than teams that do not, which would locate the cause somewhere other than the shape of the day"
   ],
   "evidenceProfile": {
-    "independentContexts": 12,
+    "independentContexts": 11,
     "evidenceTypes": 2,
     "quartersSpanned": 4,
     "counterEvidence": true
