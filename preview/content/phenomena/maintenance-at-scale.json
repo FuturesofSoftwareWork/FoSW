@@ -90,7 +90,7 @@
     }
   ],
   "observedReach": "gaining-traction",
-  "reachRationale": "The pressure the practice answers is general: production of change now outruns the human capacity to maintain it, so cleanup is deferred and backlogs and debt build in most organisations that ship with agents, not only in forerunners. Uber, Meta and Cockroach Labs each independently built an agent-run upkeep pipeline against that pressure, so the practice has a broad base of organisations with the same problem. It stops short of the centre because only organisations able to build verification tooling around it have reported doing so, and sustained-maintenance benchmarks still show agents regressing working code.",
+  "reachRationale": "Four organisations in different sectors have independently put routine upkeep in the hands of agents running continuously behind automated checks: Uber removing stale feature flags, Meta resolving performance issues across its infrastructure, Cockroach Labs working its migration-tools backlog, and Ramp triggering agent fixes from production errors and failing CI. They arrived at the same arrangement separately and run it at production scale. It stops short of the centre because only large organisations able to build their own verification tooling have reported doing so, and no off-the-shelf product or ordinary employer has yet been shown doing the same.",
   "whatWouldChangeThis": [
     "Independent reports that agent-run upkeep pipelines produce higher revert or incident rates than human-run upkeep",
     "Sustained-maintenance benchmarks showing current models still regressing working code in roughly three-quarters of runs",
@@ -105,13 +105,7 @@
   },
   "firstObserved": "2026-03-05",
   "latestEvidenceDate": "2026-12-01",
-  "reachReviewedAt": "2026-10-27",
+  "reachReviewedAt": "2026-12-09",
   "lastReviewed": "2026-10-27",
-  "possibleReachChange": {
-    "reason": "gained 1 independent context(s) since reach was last reviewed (3 -> 4)",
-    "raisedAt": "2026-12-09",
-    "signalIds": [
-      "2026-12-07-02"
-    ]
-  }
+  "possibleReachChange": null
 }

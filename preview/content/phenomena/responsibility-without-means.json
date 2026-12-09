@@ -94,9 +94,9 @@
       "note": "Ramp: engineers now own systems whose code they have not read, with agent-written fixes triggered by production errors and failing CI, including during on-call"
     }
   ],
-  "observedReach": "early-manifestations",
-  "reachReviewedAt": "2026-11-10",
-  "reachRationale": "Engineers are being made answerable for AI-assisted work in a few independent settings: one open-source project has adopted a rule that puts full responsibility on the contributor (Debian), another has proposed one (QGIS), an engineering lead at a large US telecom describes engineers leaving over verification work that earned no credit, and a UK interview study finds engineers who see risks but cannot act on them. These are forerunner cases in separate populations. Nothing yet shows employers, vendors or projects across the field adopting this arrangement as a common model.",
+  "observedReach": "gaining-traction",
+  "reachReviewedAt": "2026-12-09",
+  "reachRationale": "The arrangement is no longer confined to forerunners. Two broad surveys in different populations find the same shape: the individual engineer carries responsibility for AI-assisted work while the organisational means lag. In LeadDev's survey of 377 engineers and leaders in the US and Europe, 48% say the person who requested a change answers for it even when agents wrote, reviewed and merged it, and only 14% have defined review standards. In this project's own survey of software professionals in Finland (autumn 2026, around 250 respondents per question), 80% will not put an AI-proposed solution into production unless they can justify it, yet only 58% say they can always check such solutions carefully enough and only 36% say their organisation has practices for learning from AI errors. Debian has written the same rule into project policy. Neither survey shows organisations granting engineers the authority or recognition that the responsibility calls for.",
   "whatWouldChangeThis": [
     "Organisations counting verification and review of AI-generated work in assessment and promotion, so the engineers made answerable are given credit and time for it",
     "Responsibility for AI-generated code moving off the individual, through contracts, insurers or project rules that place it on the organisation or the tool vendor",
@@ -111,12 +111,5 @@
   "firstObserved": "2026-07-06",
   "latestEvidenceDate": "2026-12-01",
   "lastReviewed": "2026-11-10",
-  "possibleReachChange": {
-    "reason": "gained 2 independent context(s) since reach was last reviewed (4 -> 6)",
-    "raisedAt": "2026-12-09",
-    "signalIds": [
-      "2026-11-30-01",
-      "2026-12-07-02"
-    ]
-  }
+  "possibleReachChange": null
 }

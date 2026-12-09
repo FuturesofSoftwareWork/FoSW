@@ -205,7 +205,7 @@
     }
   ],
   "observedReach": "field-level-shift",
-  "reachRationale": "The finding is consistent across independent datasets at different scales, and few now deny that headline gains overstate what organisations see. That agreement is itself a change in what the field expects.",
+  "reachRationale": "The gap between individual speed-ups and team- or company-level gains is no longer a finding a few researchers report; it now shapes how the field measures and decides. DORA reports AI's effect at organisation level as modest and conditional, large employers including Meta, Amazon and Uber have dropped token leaderboards after usage failed to translate into productivity, and Meta reportedly cancelled a restructuring when internal data showed agents not delivering the assumed gains. Few in the field now treat headline coding speed-ups as what an organisation will see. It is not settled: an Amazon pilot shows teams that change how they work can carry large gains through to production.",
   "whatWouldChangeThis": [
     "Telemetry or controlled studies showing releases and organisation-level throughput rising roughly in step with coding activity",
     "Replications of the DX and DORA findings showing organisation-level gains well above 20%",
@@ -220,14 +220,7 @@
   },
   "firstObserved": "2026-01-14",
   "latestEvidenceDate": "2026-12-01",
-  "possibleReachChange": {
-    "reason": "gained 2 independent context(s) since reach was last reviewed (14 -> 16)",
-    "raisedAt": "2026-12-09",
-    "signalIds": [
-      "2026-12-07-02",
-      "2026-11-30-01"
-    ]
-  },
-  "reachReviewedAt": "2026-11-30",
+  "possibleReachChange": null,
+  "reachReviewedAt": "2026-12-09",
   "lastReviewed": "2026-11-05"
 }

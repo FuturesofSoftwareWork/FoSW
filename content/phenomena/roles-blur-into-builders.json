@@ -80,7 +80,7 @@
     }
   ],
   "observedReach": "gaining-traction",
-  "reachRationale": "Building working software outside engineering is no longer confined to forerunners. Anthropic’s interviews at 58 varied US companies found non-technical staff building software with AI across law, finance, real estate and construction, and the firms reorganising around it: IT deciding which of these apps reach production, shared platforms so non-developers can build safely, and engineering teams supporting dozens of would-be builders. Linear’s data on 166,000 users shows product managers and designers attaching pull requests three times as often in a year. Product features still stay with engineers, and the Linear measure is loose, since attaching may mean linking a change someone else wrote.",
+  "reachRationale": "Building working software outside engineering is no longer confined to forerunners. Anthropic’s interviews at 58 varied US companies found non-technical staff building software with AI across law, finance, real estate and construction, and the firms reorganising around it: IT deciding which of these apps reach production, shared platforms so non-developers can build safely, and engineering teams supporting dozens of would-be builders. Linear’s data on 166,000 users shows product managers and designers attaching pull requests three times as often in a year, and at Ramp salespeople, designers and product managers start agent sessions that engineers on the owning team take over and merge. Product features and merging still stay with engineers, and the Linear measure is loose, since attaching may mean linking a change someone else wrote.",
   "whatWouldChangeThis": [
     "Counts of commits or merged changes by non-engineer roles showing they stay a small, flat share",
     "Evidence that non-engineer changes are routinely reverted or rewritten by engineers",
@@ -94,14 +94,7 @@
   },
   "firstObserved": "2026-08-07",
   "latestEvidenceDate": "2026-12-02",
-  "reachReviewedAt": "2026-11-30",
+  "reachReviewedAt": "2026-12-09",
   "lastReviewed": "2026-10-27",
-  "possibleReachChange": {
-    "reason": "gained 2 independent context(s) since reach was last reviewed (5 -> 7)",
-    "raisedAt": "2026-12-09",
-    "signalIds": [
-      "2026-12-09-02",
-      "2026-11-30-03"
-    ]
-  }
+  "possibleReachChange": null
 }
