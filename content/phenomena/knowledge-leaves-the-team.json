@@ -1,0 +1,111 @@
+{
+  "id": "knowledge-leaves-the-team",
+  "label": "Knowledge leaves the team",
+  "title": "Knowledge of how a system works leaves the team that owns it",
+  "thesis": "As agents write more of a codebase and fewer people read it, knowledge of how a system works is leaving the team that owns it. Some teams simply lose it: engineers answer for code they have not read, and what is known ends up with whoever directed the agents. Others move it on purpose into tests, checks and specifications, so that people without that knowledge can still change the system safely.",
+  "construct": "How much of a codebase the team answerable for it understands, and how that understanding is kept and shared: whether the people who own the code have read it or can explain it; whether review, pairing or demos still pass knowledge between people; whether knowledge ends up with whoever directed the agents; and whether it is deliberately moved into tests, checks or specifications instead. Not who is answerable for a change (responsibility-without-means), how changes are checked before merge (review-shifts-to-verification), what individual learners acquire (the-vanishing-apprenticeship), whether people feel they wrote the code (supervision-without-recovery), or code quality, duplication, revert and defect rates, all of which can move while the team's understanding of its system stays the same.",
+  "currentPressure": "Agents produce more code than anyone reads, and code review, which used to spread knowledge of a system across a team, is being replaced by automated checks or dropped altogether.",
+  "status": "draft",
+  "primaryDimension": "skills-knowledge-and-learning",
+  "potentialImpact": "high",
+  "implications": [
+    {
+      "dimension": "skills-knowledge-and-learning",
+      "statement": "When review stops being reading, a team loses the routine through which knowledge of its system passed between members, and nothing replaces it unless someone decides to.",
+      "actors": [
+        "developer",
+        "reviewer",
+        "technical-lead"
+      ]
+    },
+    {
+      "dimension": "organisation-and-leadership",
+      "statement": "Knowledge of a system ends up with whoever directed the agents that built it, a single-person dependency that revert rates and delivery metrics do not show.",
+      "actors": [
+        "engineering-manager",
+        "technical-lead",
+        "organisation"
+      ]
+    },
+    {
+      "dimension": "nature-and-division-of-work",
+      "statement": "Teams that turn what reviewers knew into enforced checks and test suites let contributors without context ship, which makes writing and maintaining those checks the work that holds the system's knowledge.",
+      "actors": [
+        "developer",
+        "technical-lead",
+        "reviewer"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "signalId": "2026-11-30-01",
+      "stance": "supports",
+      "primary": true,
+      "note": "Survey of 377 engineers and leaders (CodeRabbit-sponsored): only 26% very confident they understand AI-generated changes as well as human-written ones; only 18% say reviewers regularly have enough context to judge architectural impact"
+    },
+    {
+      "signalId": "2026-11-30-02",
+      "stance": "supports",
+      "primary": true,
+      "note": "Founding engineer, ~10-person startup, no human review: says not reading most code means missing context across the business, and knowledge resting with one person"
+    },
+    {
+      "signalId": "2026-11-30-03",
+      "stance": "supports",
+      "primary": true,
+      "note": "One team went from two people reviewing and understanding each change to none within months; the EM concludes review had carried knowledge sharing, and the most experienced engineer asked to bring it back for that reason"
+    },
+    {
+      "signalId": "2026-12-07-02",
+      "stance": "supports",
+      "primary": true,
+      "note": "Ramp (~300 engineers), on-site report: engineers now own systems whose code they have not read"
+    },
+    {
+      "signalId": "2026-12-09-01",
+      "stance": "supports",
+      "primary": true,
+      "note": "Knowledge moved on purpose: every agent correction becomes a lint rule or boundary check, so ~227 monthly contributors, many without context on the codebase, ship changes; ~0.5% reverted"
+    },
+    {
+      "signalId": "2026-11-16-02",
+      "stance": "supports",
+      "primary": true,
+      "note": "AWS Emulator team has written and reviewed none of the product's code; the test suite and merge gate are what let them trust output nobody on the team reads"
+    },
+    {
+      "signalId": "2026-09-23-05",
+      "stance": "contextual",
+      "primary": true,
+      "note": "Product engineer: teams mix engineers who read generated code with engineers who do not, and must choose between maintaining a codebase through human understanding or regeneration from tested specifications. An argument with one example, not a measurement"
+    },
+    {
+      "signalId": "2026-04-20-02",
+      "stance": "contextual",
+      "primary": false,
+      "note": "O'Reilly essay naming 'comprehension debt', the gap between code that exists and code anyone understands, and arguing that review used to spread system knowledge across teams. Synthesis; its trial figure is individual learning"
+    },
+    {
+      "signalId": "2026-08-03-07",
+      "stance": "contextual",
+      "primary": false,
+      "note": "Bessemer write-up: Shopify uses weekly demos, not reversion rates, to surface gaps in engineers' understanding of what shipped. One sentence in a VC report"
+    }
+  ],
+  "observedReach": "early-manifestations",
+  "reachRationale": "The concrete cases are forerunners: Ramp, a SpaceXAI product team, one AWS team, a ten-person startup and one team at HoneyBook, each at the far end of agent use. The one broad survey (377 engineers and leaders) shows low confidence in understanding AI-written changes, which is the pressure being widespread, not teams across the field changing how they keep knowledge of their systems. No common practice, tooling category or role has formed around keeping or relocating that knowledge; the only countermeasure on record is one company's weekly demos. A reviewer could argue for gaining-traction on the strength of the survey; I read it as pressure rather than spread.",
+  "whatWouldChangeThis": [
+    "Teams that stopped reading their code keeping incident recovery times and change lead times steady over a year or more, without regenerating the code from specifications",
+    "Repeated surveys finding most engineers understand AI-written changes as well as code they wrote themselves",
+    "Teams that dropped human review widely bringing it back, as the HoneyBook team began to, so that understanding returns to people rather than leaving them"
+  ],
+  "evidenceProfile": {
+    "independentContexts": 6,
+    "evidenceTypes": 2,
+    "quartersSpanned": 1,
+    "counterEvidence": false
+  },
+  "firstObserved": "2026-04-13",
+  "latestEvidenceDate": "2026-12-01"
+}

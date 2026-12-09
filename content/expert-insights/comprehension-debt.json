@@ -7,6 +7,9 @@
   "markdownFile": "comprehension-debt.md",
   "date": "2026-05-15",
   "status": "published",
+  "relatedPhenomena": [
+    "knowledge-leaves-the-team"
+  ],
   "tags": ["Comprehension Debt", "Automation", "Developer Expertise", "Human Oversight"],
   "url": "https://medium.com/p/eb7d70c07d56"
 }
