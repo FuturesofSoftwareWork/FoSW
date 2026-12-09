@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-09-01",
+  "title": "A team that writes every agent correction into the code as a check now has 227 contributors a month, and most of its code merges without deep human review",
+  "summary": "Lauren Tan, an engineer on SpaceXAI's Grokbot desktop app, describes a team practice in which every correction a person makes to a coding agent becomes a deterministic check rather than another written instruction. The team bans patterns agents misuse, enforces boundaries between parts of the codebase, and replaces code comments with lint errors that tell the agent to fix the root cause. Tan says that the more corrections are encoded this way, the less is left for reviewers to look for, and the team now lets agents merge most of their own pull requests. Human review has shrunk to inspecting verification evidence such as videos, screenshots, state diagrams and formal proofs, and Tan says most of her own token usage now goes to verification. She cites another developer who reported that 70% of her daily tokens now go to verification, six months after saying subtle bugs kept her from trusting her agents.\n\nShe reports that in one month the team shipped 11,000 pull requests to production, with a new stable release about once a day. In October about 227 people contributed at least one change, many of them occasional contributors without much context on the codebase. The share of changes reverted held at about 0.5%, and the app's measured performance improved.",
+  "source": "Conference talk (AI Engineer)",
+  "sourceUrl": "https://www.youtube.com/watch?v=O_zcc6Xl12g",
+  "sourceType": "video",
+  "signalType": "practitioner-account",
+  "signalStrength": "weak",
+  "signalStage": "leading",
+  "observer": "Lauren Tan, engineer on SpaceXAI's Grokbot and formerly at Cursor, describing her own team's practice and figures in a recorded talk.",
+  "leadTimeEstimate": "~6-12 months",
+  "corroboration": [],
+  "detectedAt": "2026-12-09",
+  "date": "2026-11-14",
+  "status": "published",
+  "tags": [
+    "code review",
+    "verification",
+    "enforced constraints",
+    "contributors without context",
+    "agent self-merge"
+  ],
+  "category": [
+    "SDLC Change",
+    "Quality & Testing",
+    "Org & Leadership"
+  ],
+  "whyItMatters": [
+    "**Reviewer knowledge moves into code** — what reviewers used to catch is enforced by checks, so reviewing becomes building and maintaining those checks.",
+    "**Contributors without context can ship** — enforced constraints stand in for the knowledge that once had to come from an experienced reviewer.",
+    "**Assurance spending shifts to verification** — when most tokens go to verification rather than writing code, the budget for AI work becomes mainly a budget for assurance."
+  ],
+  "recommendedActions": [],
+  "risksAndCaveats": [
+    "**Frontier team selling the approach** — a frontier lab building agent tools, and the talk closes by pitching its product, so this shows what is possible there, not common practice.",
+    "**Thin quality evidence** — pull-request counts are easy to inflate and a revert rate is a narrow quality measure; none of the figures were independently checked."
+  ]
+}

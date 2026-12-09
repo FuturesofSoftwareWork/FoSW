@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-07-01",
+  "title": "Red Hat hands requirements intake to an agent that checks and splits feature requests before engineers see them, and its staff engineers push back",
+  "summary": "Catherine Weeks, an engineering director in Red Hat AI, describes how her organisation chose requirements intake rather than coding as the first part of its development process to automate. Feature requests from product managers and customers had been reaching engineering too large and too vague, and staff engineers and architects spent weeks or months negotiating with product managers before anyone knew what to build. An agent now reviews each incoming request against a set of criteria, fills gaps where it can, returns it to a person where it cannot, and splits oversized requests into pieces a team can take on. She reports that the whole product-management team was onboarded within a month, and that 12 oversized requests became 44 well-scoped ones.\n\nThe account also shows the people side. A company-wide meeting drew hundreds of sceptical comments, some staff engineers and architects resisted the automation, and some engineering leaders pushed ahead while ignoring other teams' boundaries. Weeks says that writing down the process for the agent exposed how much of it had never been documented. She also describes her own swing between alarm about AI in the industry and advocacy for it.",
+  "source": "Conference talk (InfoQ)",
+  "sourceUrl": "https://www.infoq.com/presentations/red-hat-agentic-ai-sdlc/",
+  "sourceType": "video",
+  "signalType": "practitioner-account",
+  "signalStrength": "weak",
+  "signalStage": "leading",
+  "observer": "Catherine Weeks, engineering director in Red Hat AI, describing her own organisation's internal adoption in a recorded conference talk with a published transcript.",
+  "leadTimeEstimate": "~6-12 months",
+  "corroboration": [],
+  "detectedAt": "2026-12-07",
+  "date": "2026-12-01",
+  "status": "published",
+  "tags": [
+    "requirements",
+    "product management",
+    "staff engineers",
+    "resistance to automation",
+    "process documentation"
+  ],
+  "category": [
+    "SDLC Change",
+    "Org & Leadership"
+  ],
+  "whyItMatters": [
+    "**The bottleneck moved upstream** — the first stage automated was the negotiation between product managers and architects over what to build, not coding.",
+    "**Architects lose a gatekeeping task** — work that took staff engineers weeks of back-and-forth now starts from a split the agent produces.",
+    "**Automation forces process to be written down** — undocumented ways of working become visible once an agent needs explicit criteria."
+  ],
+  "recommendedActions": [],
+  "risksAndCaveats": [
+    "**Single firsthand report** — one director's account of her own organisation, with outcome figures she chose to present.",
+    "**Vendor context** — Red Hat sells an AI platform, though the talk is about its internal engineering process; the event and date of the talk are not stated on the page."
+  ]
+}

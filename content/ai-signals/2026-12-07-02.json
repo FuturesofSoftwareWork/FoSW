@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-07-02",
+  "title": "At fintech Ramp, engineers commit six times as much code with agents, yet the number of product releases has stayed flat",
+  "summary": "The Pragmatic Engineer reports from an on-site visit to Ramp, a finance company of about 2,000 people with roughly 300 engineers. It says that output from Ramp's own coding agent has not translated into delivery: engineers commit about six times as much code as before, while the number of product releases has stayed flat as AI spending rose. Ramp also lists tying AI spend to business outcomes among the things that did not work.\n\nThis happened while engineering work itself changed a great deal. Engineers now own systems whose code they have not read. Production errors and failing CI trigger agent-written fixes, including during on-call incidents. Ramp did not mandate AI tools, and it is now consolidating efforts that teams duplicated. The extra code went somewhere other than more releases, and the report does not say where.",
+  "source": "The Pragmatic Engineer (deepdive)",
+  "sourceUrl": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+  "sourceType": "article",
+  "signalType": "practitioner-account",
+  "signalStrength": "emerging",
+  "signalStage": "concurrent",
+  "observer": "Gergely Orosz and colleagues, reporting from Ramp's New York headquarters with Ramp's CTO, Head of Applied AI, a director of engineering and platform engineers as named contributors.",
+  "leadTimeEstimate": "~3-6 months",
+  "corroboration": [],
+  "detectedAt": "2026-12-07",
+  "date": "2026-12-01",
+  "status": "published",
+  "tags": [
+    "delivery",
+    "AI spend",
+    "code ownership",
+    "on-call",
+    "output versus outcomes"
+  ],
+  "category": [
+    "Costs & Economics",
+    "SDLC Change",
+    "Org & Leadership"
+  ],
+  "whyItMatters": [
+    "**More code did not mean more releases** — a sixfold rise in committed code left the number of releases unchanged, so gains stopped before delivery.",
+    "**Ownership without reading** — engineers answer for systems whose code they never read, which changes what being accountable for a system means.",
+    "**Spend resists attribution** — even a company whose business is managing spend could not tie its AI spending to business outcomes."
+  ],
+  "recommendedActions": [],
+  "risksAndCaveats": [
+    "**Read from the free section only** — the article is paywalled; these claims come from its opening overview, and the supporting figures and context were not checked.",
+    "**Company now sells this tooling** — Ramp markets parts of its AI infrastructure as products, which gives it reason to present the transformation favourably."
+  ]
+}

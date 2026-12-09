@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-09-02",
+  "title": "At Ramp, coding-agent sessions are public by default, so engineers on the owning team take over and finish fixes that salespeople, designers and product managers start",
+  "summary": "Ramp, a finance company with about 300 engineers, makes every session of its in-house coding agent visible to colleagues by default. People post links to their sessions in public team Slack channels, and anyone can see exactly what a colleague is prompting and join to add context or steer the approach before the change reaches review. Ramp's CTO and Head of Applied AI describe how this has changed who does what. Salespeople, marketers, product managers and designers start sessions to fix problems they have found. When the approach is wrong, an engineer on the team that owns the code takes the session over and finishes it, and that team's engineers merge the change, since the team stays accountable for the code and its uptime.\n\nThey present the visibility as the main way the company learns. The Head of Applied AI calls watching how others prompt the best way the whole company learns to prompt better, and Ramp's co-CEO says use of the agent spread without a mandate because people watched each other work in shared sessions. In August the sessions were reported as public with no opt-outs. Ramp now says private sessions are possible for sensitive work, such as a customer investigation. Asked whether developers objected to their working history being public, the leaders described the company's general culture of openness rather than how engineers actually reacted.",
+  "source": "The Pragmatic Engineer (podcast)",
+  "sourceUrl": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+  "sourceType": "video",
+  "signalType": "practitioner-account",
+  "signalStrength": "weak",
+  "signalStage": "leading",
+  "observer": "Rahul Sengottuvelu, Ramp's CTO, and Veeral Patel, its Head of Applied AI, describing their own company's practice in a recorded interview with a published transcript.",
+  "leadTimeEstimate": "~6-12 months",
+  "corroboration": [
+    "https://ramp.com/blog/introducing-inspect",
+    "https://newsletter.pragmaticengineer.com/p/why-ramp-built-inspect"
+  ],
+  "detectedAt": "2026-12-09",
+  "date": "2026-12-02",
+  "status": "published",
+  "tags": [
+    "transparency",
+    "work in progress",
+    "non-engineers building",
+    "ownership",
+    "peer learning"
+  ],
+  "category": [
+    "Org & Leadership",
+    "SDLC Change",
+    "Skills & Learning"
+  ],
+  "whyItMatters": [
+    "**The process becomes visible, not just the result** — colleagues see the prompting behind a change, not only the commit.",
+    "**Engineers become finishers of others' work** — the owning team now completes and merges changes started outside engineering.",
+    "**Watching replaces some pairing** — seeing how colleagues prompt has become a main route for learning the new way of working.",
+    "**Visibility can feel like surveillance** — making half-finished work public by default raises questions of psychological safety that Ramp's account leaves open."
+  ],
+  "recommendedActions": [],
+  "risksAndCaveats": [
+    "**Leaders' account only** — no engineer or non-engineer at Ramp describes what working in public feels like, and the question about pushback went unanswered.",
+    "**Ramp sells the agent** — Ramp has offered the agent commercially since October with multiplayer sessions as a selling point, so it has reason to present the practice favourably."
+  ]
+}
