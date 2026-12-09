@@ -94,7 +94,8 @@
     }
   ],
   "observedReach": "early-manifestations",
-  "reachRationale": "The concrete cases are forerunners: Ramp, a SpaceXAI product team, one AWS team, a ten-person startup and one team at HoneyBook, each at the far end of agent use. The one broad survey (377 engineers and leaders) shows low confidence in understanding AI-written changes, which is the pressure being widespread, not teams across the field changing how they keep knowledge of their systems. No common practice, tooling category or role has formed around keeping or relocating that knowledge; the only countermeasure on record is one company's weekly demos. A reviewer could argue for gaining-traction on the strength of the survey; I read it as pressure rather than spread.",
+  "reachRationale": "The concrete cases are forerunners at the far end of agent use: Ramp, a SpaceXAI product team, one AWS team, a ten-person startup and one team at HoneyBook. In four of them knowledge was lost as people stopped reading code; in two it was moved deliberately into checks and tests. The one broad survey (377 engineers and leaders) shows that low confidence in understanding AI-written changes is widespread, but that is the pressure, not teams across the field changing how they keep knowledge of their systems. No common practice, tooling category or role has yet formed around keeping or relocating that knowledge.",
+  "reachReviewedAt": "2026-12-09",
   "whatWouldChangeThis": [
     "Teams that stopped reading their code keeping incident recovery times and change lead times steady over a year or more, without regenerating the code from specifications",
     "Repeated surveys finding most engineers understand AI-written changes as well as code they wrote themselves",

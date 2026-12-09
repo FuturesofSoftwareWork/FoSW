@@ -109,8 +109,8 @@
     }
   ],
   "observedReach": "gaining-traction",
-  "reachRationale": "Named organisations now build the environment around ready-made agents as practice: Shopify and Ramp route agents through a shared gateway, Stripe keeps scoped rules, a curated tool set and sandboxes, Spotify and Vercel supply knowledge the model lacks. Independent experiments agree that instructions on how to work add little, while supplied knowledge helps only where the agent cannot find it, and not at all for a strong model on a simple task. That is spreading practice, not yet a settled expectation across the field, and limits are described rather than shown to change results.",
-  "reachReviewedAt": "2026-11-09",
+  "reachRationale": "Named organisations now build the environment around ready-made agents as practice: Shopify and Ramp route agents through a shared gateway, Stripe keeps scoped rules, a curated tool set and sandboxes, Spotify and Vercel supply knowledge the model lacks, and a SpaceXAI team has replaced written corrections with enforced constraints. That is spreading practice among organisations that build their own agent platforms, not yet a settled expectation across the field: most teams still configure agents mainly with written instructions.",
+  "reachReviewedAt": "2026-12-09",
   "contested": false,
   "contestedNote": null,
   "whatWouldChangeThis": [
@@ -153,11 +153,5 @@
   "latestEvidenceDate": "2026-11-14",
   "construct": "What software teams put into the working environment of a packaged coding agent, and which parts of it change what the agent achieves while agent and model stay the same. Three kinds are distinguished: procedure — instructions on how to work, such as rules files, prescribed workflows and techniques, and checks the agent is made to run; information — what the agent cannot otherwise know, such as domain, architecture, conventions, design system, ownership and internal interfaces; and authority — what it may touch, such as tool and MCP access, permissions, sandboxes, gateways and policy layers. The construct also covers whether each kind's effect holds, shrinks or grows across model generations, and who designs, maintains and owns the environment. Not the harness inside the agent product (control loop, tool schemas, retry logic), including teams assembling their own agent from an SDK, except for the instruction, access and workflow elements any team configures. Not model benchmarks or releases, or agent adoption rates. Not the spread in delivery outcomes between teams with the same tooling, the acceptance suite as the definition of done, or how AI-generated changes are assured before merge — those belong to neighbouring phenomena.",
   "lastReviewed": "2026-10-27",
-  "possibleReachChange": {
-    "reason": "gained 1 independent context(s) since reach was last reviewed (7 -> 8)",
-    "raisedAt": "2026-12-09",
-    "signalIds": [
-      "2026-12-09-01"
-    ]
-  }
+  "possibleReachChange": null
 }
