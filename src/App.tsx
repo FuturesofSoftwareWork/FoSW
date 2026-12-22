@@ -3,7 +3,7 @@ import Hero from "./components/Hero";
 import ContentStream from "./components/ContentStream";
 import ContentDrawer from "./components/ContentDrawer";
 import AboutProject from "./components/AboutProject";
-import WhatIfSection from "./components/WhatIf/WhatIfSection";
+import SurveyResults from "./components/SurveyResults";
 import FuturesRadar from "./components/Radar/FuturesRadar";
 import { useContent } from "@/hooks/useContent";
 import { useDeepLink } from "@/hooks/useDeepLink";
@@ -48,7 +48,7 @@ function App() {
   return (
     <div className="bg-midnight min-h-screen text-white font-sans selection:bg-electric-blue selection:text-white">
       <Hero />
-      <WhatIfSection />
+      <SurveyResults />
       <FuturesRadar
         phenomena={phenomena}
         onOpen={(p) => openDrawer({ type: "phenomenon", data: p })}
