@@ -62,13 +62,12 @@ Full detail in [`docs/ai-signals-pipeline.md`](docs/ai-signals-pipeline.md). Wha
 ```
 src/
   components/       # React components
-    WhatIf/         # Carousel sub-components
     Radar/          # Futures radar: canvas, blips, legend, section wrapper
     drawer/         # Per-content-type drawer bodies (signal, insight, phenomenon)
   config/           # Radar vocabularies (work dimensions, actors)
   lib/              # Pure logic shared by components and hooks (no React)
   data/             # Static fallback content
-  hooks/            # Custom React hooks (useContent, useCarouselAutoplay)
+  hooks/            # Custom React hooks (useContent, useDeepLink)
   types/            # TypeScript interfaces and types
   App.tsx           # Main app layout
 public/

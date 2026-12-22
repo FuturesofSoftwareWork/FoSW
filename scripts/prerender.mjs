@@ -68,6 +68,29 @@ function verifyItemPages(kind, items, contentPath) {
   console.log(`Verified ${items.length} ${kind} page(s).`);
 }
 
+// The survey results page is a standalone document copied from
+// public/survey/, not a route of the app, so nothing derives its date.
+// Bump this when the page changes.
+const SURVEY_LASTMOD = "2026-12-21";
+
+/**
+ * The survey page is static HTML that Vite copies verbatim, so the
+ * previewNoindex plugin never sees it. Without this the preview build would
+ * serve an indexable duplicate of it at /FoSW/preview/survey/.
+ */
+function noindexPreviewSurvey() {
+  const surveyPath = join(DIST_DIR, "survey", "index.html");
+  if (!existsSync(surveyPath)) return;
+  const html = readFileSync(surveyPath, "utf-8");
+  if (html.includes('name="robots"')) return;
+  writeFileSync(
+    surveyPath,
+    html.replace("<head>", '<head>\n<meta name="robots" content="noindex, nofollow">'),
+    "utf-8",
+  );
+  console.log("Preview build: marked survey/index.html noindex");
+}
+
 function refreshSitemap(articleUrls) {
   const sitemapPath = join(DIST_DIR, "sitemap.xml");
   const today = new Date().toISOString().slice(0, 10);
@@ -79,6 +102,7 @@ function refreshSitemap(articleUrls) {
   </url>`;
   const entries = [
     urlEntry(`${SITE_URL}/`, today, "1.0", "weekly"),
+    urlEntry(`${SITE_URL}/survey/`, SURVEY_LASTMOD, "0.8", "monthly"),
     ...articleUrls.map((a) => urlEntry(a.url, a.lastmod, "0.8", "monthly")),
   ];
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
@@ -239,6 +263,7 @@ async function prerender() {
         console.log("Preview build: removed sitemap.xml");
       }
       writePreviewRobots();
+      noindexPreviewSurvey();
     } else {
       refreshSitemap([...insightUrls, ...signalUrls]);
     }

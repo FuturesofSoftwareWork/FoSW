@@ -42,9 +42,31 @@ function previewNoindex(): Plugin {
   }
 }
 
+/**
+ * The survey page is a standalone document in `public/survey/`. GitHub Pages
+ * serves its `index.html` for `/survey/`, but the dev server does not look for
+ * directory indexes under `public/` and falls back to the app instead, so the
+ * "Read the full results" link would just reload the home page. Dev only.
+ */
+function serveSurveyInDev(): Plugin {
+  return {
+    name: 'serve-survey-in-dev',
+    configureServer(server) {
+      const surveyUrl = `${server.config.base}survey/`
+      server.middlewares.use((req, _res, next) => {
+        const [pathname, query] = (req.url ?? '').split('?')
+        if (pathname === surveyUrl) {
+          req.url = `${surveyUrl}index.html${query ? `?${query}` : ''}`
+        }
+        next()
+      })
+    },
+  }
+}
+
 // https://vitejs.dev/config/
 export default defineConfig({
-  plugins: [react(), previewNoindex()],
+  plugins: [react(), previewNoindex(), serveSurveyInDev()],
   base: '/FoSW/',
   resolve: {
     alias: {
